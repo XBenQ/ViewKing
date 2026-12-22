@@ -1,0 +1,10 @@
+data/
+backups/
+bin/
+obj/
+*.tmp
+*.bak
+*.user
+*.suo
+running_url.txt
+src/FolderGalleryFx/index.html.gz

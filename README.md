@@ -1,7 +1,22 @@
 # 看圖王（ViewKing）
 
 <p align="center">
-  <strong><a href="#繁體中文">繁體中文</a></strong> ｜ <strong><a href="#english">English</a></strong>
+  <strong><a href="#繁體中文">繁體中文</a></strong>：
+  <a href="#功能預覽">預覽</a> ·
+  <a href="#專案特點">特點</a> ·
+  <a href="#下載方式">下載</a> ·
+  <a href="#安裝方式">安裝</a> ·
+  <a href="#使用方式">使用</a> ·
+  <a href="#常用快捷鍵">快捷鍵</a> ·
+  <a href="#常見問題faq">FAQ</a>
+  <br />
+  <strong><a href="#english">English</a></strong>:
+  <a href="#key-features">Features</a> ·
+  <a href="#download">Download</a> ·
+  <a href="#installation">Installation</a> ·
+  <a href="#usage">Usage</a> ·
+  <a href="#keyboard-shortcuts">Shortcuts</a> ·
+  <a href="#faq">FAQ</a>
 </p>
 
 <a id="繁體中文"></a>

@@ -1,5 +1,11 @@
 # 看圖王（ViewKing）
 
+<p align="center">
+  <strong><a href="#繁體中文">繁體中文</a></strong> ｜ <strong><a href="#english">English</a></strong>
+</p>
+
+<a id="繁體中文"></a>
+
 一款只有 **`278 KB`**、**免安裝任何 Runtime（利用 Windows 10/11 內建 `.NET Framework 4.8`）**、下載單檔雙擊即用的極速大資料夾看圖與管理工具。
 
 > **Download**: 前往 [Releases](https://github.com/XBenQ/ViewKing/releases/latest) 下載 **`ViewKing.exe`**（看圖王單檔執行檔），直接雙擊即可開始使用，無須安裝 `.NET 8` 或 `ASP.NET Core`。
@@ -97,3 +103,97 @@
 
 - 所有索引與縮圖快取皆只存於程式同層的 `data/` 本機資料夾內，完全離線運作、不上傳任何資料。
 - 採用 [MIT License](LICENSE) 開源釋出。
+
+---
+
+<a id="english"></a>
+
+# ViewKing (看圖王) — English
+
+A blazing-fast Windows image & video browser/manager packaged as a single **`278 KB`** executable. It runs on the built-in **`.NET Framework 4.8`** in Windows 10/11 with **zero installation and zero external dependencies** — just download and double-click.
+
+> **Download**: Get **`ViewKing.exe`** from [Releases](https://github.com/XBenQ/ViewKing/releases/latest). No `.NET 8` or `ASP.NET Core` installation required.
+
+---
+
+## Key Features
+
+- **Ultra-lightweight Single File (`278 KB`)**: Zero NuGet dependencies. Embeds a `GZip`-compressed web UI and multi-size icon inside one `.exe`, powered by Windows' built-in `HttpListener` and an Edge/Chrome App Mode window.
+- **13.7x Faster Pre-warming Engine**:
+  - Single-open file handling with 64 KB raw byte EXIF orientation scanning eliminates double-decode overhead.
+  - Pre-created `00..ff` thumbnail buckets + in-memory `SHA1` cache hash table deliver millisecond-level repeat opens and `/cache-summary` lookups.
+  - **Front-to-back ordered pre-warming**: Browse earlier images smoothly while remaining thumbnails keep building in the background; background workers automatically yield to foreground viewing.
+  - Benchmarked at **`449.7 img/s`** on 24 CPU cores (up from `32.8 img/s`), scanning and pre-warming 100 real JPEGs end-to-end in `401 ms`.
+- **Browser-style Tab Bar (`#libTabsBar`)**:
+  - Adding a folder creates a tab immediately with live pre-warm progress aligned to 1 decimal place (`%`).
+  - Independent `✕` button per tab (`Shift+click` skips confirmation) with optimistic instant removal.
+  - `libDataCache` stores parsed library data and folder trees in memory for instant tab switching.
+- **Rich Viewing & 7 Grouping Modes**:
+  - **7 grouping modes**: Folder, Year-Month, Year, File Extension, Kind (Image/Video), Size Bucket, and Flat.
+  - Instant toggle between **Thumbnail Grid** and sortable **Details List**, plus a resizable/collapsible folder sidebar (`Ctrl+B`).
+  - **Lightbox viewer**: Smooth mouse-wheel zoom (`10%`–`800%`), `50%` / `100%` / `200%` presets, custom numeric `%` input, drag-to-pan, double-click reset, and inline video playback.
+  - **Fast search** (`Ctrl+F` / `/`): Multi-word `AND`, `-exclude`, Windows `\` path matching, and yellow keyword highlights.
+- **Built-in File Explorer Operations**:
+  - `Shift` range selection, `Ctrl` multi-selection, context menu, and floating selection bar.
+  - **Copy / Cut / Paste** synced with the Windows system clipboard, Rename (`F2`), and foreground-enforced **Reveal in Explorer**.
+  - **Safe Delete** always moves files to the Windows Recycle Bin.
+- **Built-in Image Editor & Target-size Compression**:
+  - Crop (free / `1:1` / `4:3` / `16:9` / `3:2`), rotate ±`90°`, flip horizontally.
+  - Export to `WebP`, `JPEG`, `PNG`, or `BMP` with side-by-side **original vs. estimated size** and smart quality target-size (`KB`/`MB`) compression.
+- **Personalization & Full Bilingual UI (`繁體中文` / `English`)**:
+  - Dark / Light / System themes, 6 preset accent colors + custom picker.
+  - All 3 confirmation dialogs (remove library, delete files, overwrite original) include a **"Don't ask again"** checkbox with toggles in Settings.
+
+---
+
+## Download
+
+- **End users (portable single file)**: Download **`ViewKing.exe`** (`278 KB`) from [GitHub Releases](https://github.com/XBenQ/ViewKing/releases/latest).
+- **Developers (source code)**:
+  ```bash
+  git clone https://github.com/XBenQ/ViewKing.git
+  cd ViewKing
+  ```
+
+---
+
+## Installation
+
+- **Requirements**: Windows 10 / 11 (built-in `.NET Framework 4.8`), Microsoft Edge or Google Chrome recommended for the standalone app window.
+- **Portable**: No installer or extra SDK/Runtime needed. Place `ViewKing.exe` in any folder (or USB drive) and double-click to launch. On first run, a local `data/` directory is created beside the executable for indexes and thumbnail caches.
+- **Build from source**: No Visual Studio or NuGet packages required. Run `build.bat` on Windows 10/11 to compile `ViewKing.exe` using the built-in compiler:
+  ```bat
+  build.bat
+  ```
+
+---
+
+## Usage
+
+1. **Launch & add a folder**: Double-click `ViewKing.exe`, then click **"＋ Select Folder"** or **"Enter Path"** (e.g., `D:\Photos`).
+2. **Browse while pre-warming**: A tab appears immediately in `#libTabsBar` with bottom-right progress `%`. You can start viewing already-cached images right away and queue additional folders in parallel.
+3. **Group & search**: Switch between the **7 grouping modes**, press `Ctrl+F` / `/` for multi-word and `-exclude` search, and toggle between Grid and Details List views.
+4. **Manage & edit**: Use `Shift`/`Ctrl` multi-select with Copy/Cut/Paste (Windows clipboard synced), `F2` to rename, or `Delete` to send to the Recycle Bin. Open the lightbox to zoom or launch the editor to crop and compress to a target file size.
+5. **System tray & exit**: Closing the window minimizes ViewKing to the system tray for instant single-instance reopening. Right-click the tray icon and choose **Exit** to terminate cleanly before updating the `.exe`.
+
+### Keyboard Shortcuts
+
+| Shortcut | Action |
+| :--- | :--- |
+| `Ctrl+F` / `/` | Focus search box |
+| `Ctrl+B` | Collapse / expand folder sidebar |
+| `Shift` + Click | Range select items |
+| `Ctrl` + Click | Toggle multi-selection |
+| `Ctrl+C` / `Ctrl+X` / `Ctrl+V` | Copy / Cut / Paste (system clipboard) |
+| `F2` | Rename selected file |
+| `Delete` | Move to Recycle Bin |
+| `←` / `→` / Wheel | Lightbox prev/next, smooth zoom |
+
+### FAQ
+- **Why is the release binary named `ViewKing.exe` instead of `看圖王.exe`?** GitHub Releases automatically renames non-ASCII (Chinese) filenames to `default.exe`, so the English filename `ViewKing.exe` is used consistently.
+- **Does it upload any photos or indexes?** No. All indexes and thumbnail caches stay strictly inside the local `data/` folder next to the executable (100% offline).
+
+## Privacy & License
+
+- All indexes and thumbnail caches are stored locally inside `data/` next to the executable. Nothing is uploaded.
+- Released under the [MIT License](LICENSE).

@@ -14,7 +14,7 @@ if errorlevel 1 exit /b 1
 
 "%FX%\csc.exe" /nologo /target:winexe /optimize+ /platform:anycpu ^
   /win32icon:"%SRC%\app.ico" ^
-  /out:"看圖王.exe" ^
+  /out:"ViewKing.exe" ^
   /resource:"%SRC%\index.html.gz,FolderGallery.index.html.gz" ^
   /resource:"%SRC%\app.ico,FolderGallery.app.ico" ^
   /r:"%FX%\System.Drawing.dll" ^
@@ -29,4 +29,4 @@ if errorlevel 1 exit /b 1
   "%SRC%\GalleryModels.cs" "%SRC%\ThumbnailService.cs" "%SRC%\GalleryEngine.cs" "%SRC%\Program.cs"
 
 if errorlevel 1 exit /b 1
-echo [OK] Built 看圖王.exe
+echo [OK] Built ViewKing.exe

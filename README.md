@@ -2,7 +2,17 @@
 
 一款只有 **`278 KB`**、**免安裝任何 Runtime（利用 Windows 10/11 內建 `.NET Framework 4.8`）**、下載單檔雙擊即用的極速大資料夾看圖與管理工具。
 
-> **Download**: 前往 [Releases](https://github.com/XBenQ/ViewKing/releases/latest) 下載 **`看圖王.exe`**，直接雙擊即可開始使用，無須安裝 `.NET 8` 或 `ASP.NET Core`。
+> **Download**: 前往 [Releases](https://github.com/XBenQ/ViewKing/releases/latest) 下載 **`ViewKing.exe`**（看圖王單檔執行檔），直接雙擊即可開始使用，無須安裝 `.NET 8` 或 `ASP.NET Core`。
+
+---
+
+## 功能預覽
+
+<p align="center">
+  <img src="docs/images/card_01.png" alt="看圖王 ViewKing v3.5 主視覺與 278 KB 零環境亮點" width="32%" />
+  <img src="docs/images/card_02.png" alt="看圖王 ViewKing v3.5 13.7x 極速預掃與分頁瀏覽" width="32%" />
+  <img src="docs/images/card_03.png" alt="看圖王 ViewKing v3.5 檔案總管操作與圖片編輯壓縮" width="32%" />
+</p>
 
 ---
 
@@ -53,7 +63,7 @@
 
 ## 自行編譯（無須安裝任何 SDK）
 
-在 Windows 10/11 直接雙擊或執行 `build.bat` 即可透過系統內建 `.NET Framework 4.8` 編譯出單檔 `看圖王.exe`：
+在 Windows 10/11 直接雙擊或執行 `build.bat` 即可透過系統內建 `.NET Framework 4.8` 編譯出單檔 `ViewKing.exe`：
 
 ```bat
 build.bat
